@@ -1,5 +1,6 @@
 {
-    "mne": "/path/to/sub-01_task-example_raw.fif",
-    "bads": ["MEG2423", "MEG2422"],
+    "raw": "/path/to/sub-01_task-example_raw.fif",
+    "bads": "MEG2423,MEG2422",
+    "reset_bads": false,
     "annotations": "2,2,bibi\n5,2,bad_bobo,MEG2121"
 }
